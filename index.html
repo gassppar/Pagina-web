@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC Caco | Portfolio</title>
+    <link rel="stylesheet" href="./mccaco_style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Raleway:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        /* RESET Y ESTILOS BASE */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0d0d0d;
+            font-family: 'Raleway', sans-serif;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 1.5rem 3.5rem;
+            gap: 2.5rem;
+            background: rgba(13, 13, 13, 0.8);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #4CAF7D;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            min-height: 600px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://robertoramasso.com/wp-content/uploads/contrataciones-mc-caco.jpg');
+            background-size: cover;
+            background-position: center 20%;
+            filter: grayscale(20%);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(13, 13, 13, 0.2) 0%, rgba(13, 13, 13, 0.9) 70%, #0d0d0d 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            margin-left: auto;
+            padding: 0 4rem;
+            max-width: 600px;
+            text-align: right;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background: #fff;
+            padding: 100px 10%;
+            color: #333;
+        }
+
+        .about-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 50px;
+        }
+
+        .about-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #4CAF7D;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-profile img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            filter: grayscale(100%);
+            transition: 0.5s;
+        }
+
+        .about-profile img:hover {
+            filter: grayscale(0%);
+        }
+
+        /* STATS BAR */
+        .stats-bar {
+            background: #0d0d0d;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 80px 10%;
+            gap: 40px;
+        }
+
+        .stat-item {
+            text-align: center;
+            color: #fff;
+        }
+
+        .stat-item h3 {
+            color: #4CAF7D;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .stats-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="./index.html">Inicio</a>
+        <a href="./experiencia.html">Experiencia</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>MC<br>CACO</h1>
+            <p>Cumbiero apasionado por crear hits del momento y hacer bailar a toda una generación.</p>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Trayectoria</h2>
+                <p>A lo largo de su trayectoria, la banda ha lanzado discos como "Difusión" (2011), "Y Suena El MC Caco"
+                    (2012) y "Hola Bebé" (2018). Canciones como "Mujer Yo Te Amo", "Boca Yo Te Amo", y "Suena mi bajo
+                    cumbiero" consolidaron su presencia en la escena musical. En 2020, después de un tiempo sin nuevas
+                    producciones, regresaron con el sencillo "Sigues con él", demostrando su capacidad para reinventarse
+                    y mantenerse relevantes.</p>
+            </div>
+            <div class="about-profile">
+                <img src="https://laagencia.biz/contratar/mc-caco.jpg" alt="MC Caco">
+            </div>
+        </div>
+    </section>
+    <main>
+        <section>
+
+        </section>
+
+        <section class="stats-bar">
+            <div class="stat-card spotify-card">
+                <div class="spotify-logo-container">
+                    <img src="./spotyfi.png" alt="Logo Spotify">
+                </div>
+                <div class="spotify-info">
+                    <span class="stat-label">Oyentes Mensuales</span>
+                    <h2 class="stat-number">231.3K</h2>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <h3>Experiencia</h3>
+                <p>15 años recorriendo escenarios.</p>
+            </div>
+
+            <div class="stat-item">
+                <h3>Hits</h3>
+                <p>Más de 50 temas producidos.</p>
+            </div>
+        </section>
+        
+    </main>
+<!-- SECCIÓN PORTFOLIO INDEPENDIENTE -->
+<section class="portfolio-main" id="portfolio">
+    <div class="port-container">
+        <div class="port-header">
+            <h2 class="port-title">Portfolio Musical</h2>
+            <p class="port-intro">Hits destacados y producciones audiovisuales de MC Caco.</p>
+        </div>
+        
+        <div class="port-grid">
+            <!-- Tarjeta 1: Hacé lo que quieras -->
+            <div class="port-card">
+                <div class="port-img-box">
+                    <img src="./chetooomalll.jpg" alt="Hacé lo que quieras">
+                </div>
+                <div class="port-content">
+                    <span class="port-tag"></span>
+                    <h3>Cheto mal</h3>
+                    <p>Producción de beat y letras con millones de reproducciones en plataformas digitales.</p>
+                    <a href="https://www.youtube.com/watch?v=LQy5ACyBzPE" target="_blank" class="port-link">Escuchar en YouTube →</a>
+                </div>
+                                    <audio src="./mccaco - 1.mp3" controls></audio>
+
+            </div>
+
+            <!-- Tarjeta 2: La Cumbia del Garrote -->
+            <div class="port-card">
+                <div class="port-img-box">
+                    <img src="./mccacccooo.png" alt="La Cumbia del Garrote">
+                </div>
+                <div class="port-content">
+                    <span class="port-tag">Clásico</span>
+                    <h3>Si al bajo voy yo</h3>
+                    <p>Uno de los hits más icónicos que definió el sonido de la movida tropical argentina.</p>
+                    <a href="https://www.youtube.com/watch?v=ARr9C53sE-M&list=RDARr9C53sE-M&start_radio=1&pp=ygUIIG1jIGNhY2-gBwE%3D" target="_blank" class="port-link">Escuchar en YouTube →</a>
+                </div>
+                <audio src="./Si voy al bajo soy yo.mp3" controls></audio>
+            </div>
+
+            <!-- Tarjeta 3: Pasado Pisado -->
+            <div class="port-card">
+                <div class="port-img-box">
+                    <img src="./gordo.jpg" alt="El grandote">
+                </div>
+                <div class="port-content">
+                    <span class="port-tag">Colaboración</span>
+                    <h3>Gordo</h3>
+                    <p>Fusión de estilos y ritmos bailables en colaboración con grandes referentes del género.</p>
+                    <a href="https://www.youtube.com/watch?v=ug-do07fqhs&list=RDug-do07fqhs&start_radio=1&pp=ygUQZWwgZ29yZG8gbWMgY2Fjb6AHAQ%3D%3D" target="_blank" class="port-link">Escuchar en YouTube →</a>
+                </div>
+                <audio src="./GORDO - MC CACO - VISUALIZER.mp3" controls></audio>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+</body>
+
+</html>

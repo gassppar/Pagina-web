@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC Caco | Portfolio</title>
+    <link rel="stylesheet" href="./mccaco_style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Raleway:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        /* RESET Y ESTILOS BASE */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0d0d0d;
+            font-family: 'Raleway', sans-serif;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 1.5rem 3.5rem;
+            gap: 2.5rem;
+            background: rgba(13, 13, 13, 0.8);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #4CAF7D;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            min-height: 600px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url(./chetomal2.jpg);
+            background-size: cover;
+            background-position: center 20%;
+            filter: grayscale(20%);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(13, 13, 13, 0.2) 0%, rgba(13, 13, 13, 0.9) 70%, #0d0d0d 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            margin-left: auto;
+            padding: 0 4rem;
+            max-width: 600px;
+            text-align: right;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background: #fff;
+            padding: 100px 10%;
+            color: #333;
+        }
+
+        .about-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 50px;
+        }
+
+        .about-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #4CAF7D;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-profile img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            filter: grayscale(100%);
+            transition: 0.5s;
+        }
+
+        .about-profile img:hover {
+            filter: grayscale(0%);
+        }
+
+        /* STATS BAR */
+        .stats-bar {
+            background: #0d0d0d;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 80px 10%;
+            gap: 40px;
+        }
+
+        .stat-item {
+            text-align: center;
+            color: #fff;
+        }
+
+        .stat-item h3 {
+            color: #4CAF7D;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .stats-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="./index.html">Inicio</a>
+        <a href="./experiencia.html">Experiencia</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Su<br>Experencia</h1>
+            <p>Aca veras su experencia, sus colaboraciones y etc.</p>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Experiencia</h2>
+                <p>MC Caco se consolidó como una figura central de la cumbia base en Argentina tras su irrupción mediática entre 2007 y 2008, diferenciándose de la cumbia villera tradicional por un sonido más acelerado, letras cargadas de humor y un estilo vocal muy particular. Con éxitos masivos como "La gorda", logró trascender los boliches tropicales para sonar en todo el país, colaborando con referentes de la talla de El Polaco y Nene Malo en su momento de mayor auge. A pesar de los cambios en las tendencias musicales, hoy mantiene su vigencia como un artista clásico, adaptando sus hits a plataformas digitales y recorriendo escenarios gracias a la nostalgia de una generación que convirtió sus canciones en himnos infaltables de la cultura popular.</p>
+            </div>
+            <div class="about-profile">
+                <img src="./mccaco2.jpg" alt="MC Caco">
+            </div>
+        </div>
+    </section>
+    <main>
+        <section>
+
+        </section>
+
+        <section class="stats-bar">
+            <div class="stat-card spotify-card">
+                <div class="spotify-logo-container">
+                    <img src="./spotyfi.png" alt="Logo Spotify">
+                </div>
+                <div class="spotify-info">
+                    <span class="stat-label">Oyentes Mensuales</span>
+                    <h2 class="stat-number">231.3K</h2>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <h3>Experiencia</h3>
+                <p>15 años recorriendo escenarios.</p>
+            </div>
+
+            <div class="stat-item">
+                <h3>Hits</h3>
+                <p>Más de 50 temas producidos.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+    </footer>
+<section id="experiencia" class="experience-section">
+    <div class="experience-container">
+        <h2 class="section-title">Mejores Colaboraciones</h2>
+        <p class="section-subtitle">¡Click en la foto para conocer la historia detrás de cada colaboracion!</p>
+
+        <div class="feats-grid">
+            <!-- Feat 1 -->
+            <div class="feat-card" onclick="openExpModal('MC Caco x El Polaco', 'Una de las uniones más fuertes de la cumbia. Esta colaboración marcó un antes y un después en las giras nacionales, fusionando dos estilos líderes de la movida tropical.', 'https://i.ytimg.com/vi/S7-QYJ46Eow/hqdefault.jpg')">
+                <div class="feat-img-box">
+                    <img src="./polaco.jpg" alt="Feat con El Polaco">
+                    <div class="feat-overlay"><span>Ezequiel Iván Cwirkaluk, conocido como "El Polaco" (Villa Caraza, 1987), es un destacado cantante de cumbia argentina</span></div>
+                </div>
+                <div class="feat-info">
+                    <h4>Con El Polaco</h4>
+                    <span class="feat-tag">HIT NACIONAL</span>
+                </div>
+            </div>
+
+            <!-- Feat 2 -->
+            <div class="feat-card" onclick="openExpModal('MC Caco x Román el Original', 'Un encuentro de clásicos. En este feat se trabajó un sonido más bailable y moderno que escaló rápido en los rankings de las radios argentinas.', 'https://i.ytimg.com/vi/Dq7jA-vSIsU/hqdefault.jpg')">
+                <div class="feat-img-box">
+                    <img src="romaneloriginal.jpg" alt="Feat con Román">
+                    <div class="feat-overlay"><span>Román Ezequiel Sívori (Buenos Aires, 20 de noviembre de 1983), conocido como Román El Original, es un cantante y compositor argentino fundamental en la cumbia villera y pionero en fusionar cumbia con reggaetón a principios de los 2000</span></div>
+                </div>
+                <div class="feat-info">
+                    <h4>Con Román El Original</h4>
+                    <span class="feat-tag">CLÁSICO TROPICAL</span>
+                </div>
+            </div>
+
+            <!-- Feat 3 -->
+            <div class="feat-card" onclick="openExpModal('MC Caco x Damas Gratis', 'La máxima expresión de la cumbia villera. Esta colaboración en vivo es recordada como uno de los momentos más importantes de su carrera en escenarios masivos.', 'https://i.ytimg.com/vi/X_zY_5K-nBc/hqdefault.jpg')">
+                <div class="feat-img-box">
+                    <img src="pablolescano.jpg" alt="Feat con Pablito Lescano">
+                    <div class="feat-overlay"><span>Pablo Lescano (nacido el 8 de diciembre de 1977 en San Isidro) es un influyente músico, compositor y tecladista argentino, reconocido fundador y líder de la banda de cumbia villera Damas Gratis</span></div>
+                </div>
+                <div class="feat-info">
+                    <h4>Con Pablito Lescano</h4>
+                    <span class="feat-tag">COLABORACIÓN HISTÓRICA</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+
+</html>
